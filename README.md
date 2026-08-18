@@ -105,3 +105,7 @@ l'interfaccia rileva automaticamente se è in esecuzione dentro Electron
 ## Licenza
 
 Rilasciato con licenza [MIT](LICENSE).
+
+## Partecipazione dell'IA alla creazione di progetti
+
+Questo progetto è stato creato utilizzando l'intelligenza artificiale. Attualmente è in fase di test, quindi potrebbe contenere bug, sia critici che minori.
