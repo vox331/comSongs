@@ -26,6 +26,6 @@ yarn-debug.log*
 yarn-error.log*
 *.log
 
-# Env
+# Env 
 .env
 .env.local
